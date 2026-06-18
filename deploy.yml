@@ -1,0 +1,7 @@
+---
+  - hosts: localhost
+    tasks:
+    - name: copy JAR file
+      copy:
+          src: target/maven11-1.0-SNAPSHOT.jar
+          dest: /home/cbitexam/maven11-1.0-SNAPSHOT.jar
